@@ -1,0 +1,12 @@
+Hardware & Software Asset Lifecycle Management (HAM & SAM)
+
+Goal: Track physical IT hardware inventory across stockrooms and manage software license entitlements to maintain vendor audit compliance.
+
+Key Capabilities Built
+
+• Stockroom & Hardware Lifecycle (HAM): Configured a local IT stockroom (San Diego IT Stockroom) and tracked hardware assets (alm_hardware) across full lifecycle states (In Stock / Available -> In Use -> Retired), verifying automatic Asset-to-CMDB Configuration Item (cmdb_ci_computer) synchronization.
+• Software Entitlements & Compliance (SAM): Created software license pools (alm_license) with defined purchased rights and managed User Entitlements (alm_entitlement_user) to track allocated versus available seats.
+
+
+Core Skills Demonstrated
+• Asset, CMDB & ITOM: Hardware Asset Management (HAM), Software Asset Management (SAM), CMDB Dependency Views, ITOM Discovery & MID Server Architecture
